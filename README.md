@@ -29,7 +29,7 @@
 <img alt="Vue" src="https://img.shields.io/badge/-Vue.js-35495e?style=flat&logo=vue.js" />
 <img alt="Flask" src="https://img.shields.io/badge/-Flask-grey?style=flat&logo=Flask" />
 
-Home Page: [here](https://haust-kevin.github.io/blog/)
+Home Page: [here](https://haust-kevin.github.io/)
 
 Gitee Page: [gitee](https://gitee.com/little-sweet-cookie)
 
